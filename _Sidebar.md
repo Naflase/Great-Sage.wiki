@@ -1,0 +1,31 @@
+**English**
+
+- [Home](Home)
+- [Installation](Installation)
+- [Voice setup](Voice-setup)
+- [First launch and commands](First-launch-and-commands)
+- [Skills and growth](Skills-and-growth)
+- [Trust and routines](Trust-and-routines)
+- [Learn mode](Learn-mode)
+- [Providers](Providers)
+- [VS Code extension](VS-Code-extension)
+- [League of Legends coach](League-of-Legends-coach)
+- [Privacy and security](Privacy-and-security)
+- [Development](Development)
+- [FAQ and troubleshooting](FAQ-and-troubleshooting)
+
+**Français**
+
+- [Accueil](Accueil-fr)
+- [Installation](Installation-fr)
+- [Configurer la voix](Voice-setup-fr)
+- [Premier lancement et commandes](First-launch-and-commands-fr)
+- [Compétences et croissance](Skills-and-growth-fr)
+- [Confiance et routines](Trust-and-routines-fr)
+- [Mode apprentissage](Learn-mode-fr)
+- [Fournisseurs](Providers-fr)
+- [Extension VS Code](VS-Code-extension-fr)
+- [Coach League of Legends](League-of-Legends-coach-fr)
+- [Confidentialité et sécurité](Privacy-and-security-fr)
+- [Développement](Development-fr)
+- [FAQ et dépannage](FAQ-and-troubleshooting-fr)
